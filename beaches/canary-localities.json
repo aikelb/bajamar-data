@@ -1,0 +1,3131 @@
+{
+  "catalogueVersion": "612c75155f3b73411f452eade3b74cba155004171fd45f9860160e462c448d2a",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright), plus hand-curated Gran Canaria beach points by Bajamar",
+  "localities": [
+    {
+      "id": "las-canteras",
+      "regionId": "ES.53",
+      "name": "Las Canteras",
+      "area": "Gran Canaria",
+      "latitude": 28.13817,
+      "longitude": -15.43735,
+      "stationId": "neaps-ticon-las_palmas-217-esp-uhslc_fd"
+    },
+    {
+      "id": "confital",
+      "regionId": "ES.53",
+      "name": "El Confital",
+      "area": "Gran Canaria",
+      "latitude": 28.15952,
+      "longitude": -15.43637,
+      "stationId": "neaps-ticon-las_palmas-217-esp-uhslc_fd"
+    },
+    {
+      "id": "alcaravaneras",
+      "regionId": "ES.53",
+      "name": "Las Alcaravaneras",
+      "area": "Gran Canaria",
+      "latitude": 28.13035,
+      "longitude": -15.42886,
+      "stationId": "neaps-ticon-las_palmas-217-esp-uhslc_fd"
+    },
+    {
+      "id": "la-laja",
+      "regionId": "ES.53",
+      "name": "La Laja",
+      "area": "Gran Canaria",
+      "latitude": 28.05789,
+      "longitude": -15.41823,
+      "stationId": "model-eot20-la-laja"
+    },
+    {
+      "id": "san-cristobal",
+      "regionId": "ES.53",
+      "name": "San Cristóbal",
+      "area": "Gran Canaria",
+      "latitude": 28.07609,
+      "longitude": -15.41443,
+      "stationId": "model-eot20-san-cristobal"
+    },
+    {
+      "id": "aguadulce",
+      "regionId": "ES.53",
+      "name": "Aguadulce",
+      "area": "Gran Canaria",
+      "latitude": 27.96376,
+      "longitude": -15.38172,
+      "stationId": "model-eot20-aguadulce"
+    },
+    {
+      "id": "melenara",
+      "regionId": "ES.53",
+      "name": "Melenara",
+      "area": "Gran Canaria",
+      "latitude": 27.98737,
+      "longitude": -15.375,
+      "stationId": "model-eot20-melenara"
+    },
+    {
+      "id": "salinetas",
+      "regionId": "ES.53",
+      "name": "Salinetas",
+      "area": "Gran Canaria",
+      "latitude": 27.98278,
+      "longitude": -15.3778,
+      "stationId": "model-eot20-salinetas"
+    },
+    {
+      "id": "playa-hombre",
+      "regionId": "ES.53",
+      "name": "Playa del Hombre",
+      "area": "Gran Canaria",
+      "latitude": 27.997,
+      "longitude": -15.375,
+      "stationId": "model-eot20-playa-hombre"
+    },
+    {
+      "id": "vargas",
+      "regionId": "ES.53",
+      "name": "Playa de Vargas",
+      "area": "Gran Canaria",
+      "latitude": 27.89003,
+      "longitude": -15.39402,
+      "stationId": "model-eot20-vargas"
+    },
+    {
+      "id": "arinaga",
+      "regionId": "ES.53",
+      "name": "Arinaga",
+      "area": "Gran Canaria",
+      "latitude": 27.85487,
+      "longitude": -15.39881,
+      "stationId": "model-eot20-arinaga"
+    },
+    {
+      "id": "pozo-izquierdo",
+      "regionId": "ES.53",
+      "name": "Pozo Izquierdo",
+      "area": "Gran Canaria",
+      "latitude": 27.82488,
+      "longitude": -15.42291,
+      "stationId": "model-eot20-pozo-izquierdo"
+    },
+    {
+      "id": "tarajalillo",
+      "regionId": "ES.53",
+      "name": "Playa de Tarajalillo",
+      "area": "Gran Canaria",
+      "latitude": 27.78196,
+      "longitude": -15.51694,
+      "stationId": "model-eot20-tarajalillo"
+    },
+    {
+      "id": "bahia-feliz",
+      "regionId": "ES.53",
+      "name": "Playa de Bahía Feliz",
+      "area": "Gran Canaria",
+      "latitude": 27.78169,
+      "longitude": -15.51746,
+      "stationId": "model-eot20-bahia-feliz"
+    },
+    {
+      "id": "san-agustin",
+      "regionId": "ES.53",
+      "name": "San Agustín",
+      "area": "Gran Canaria",
+      "latitude": 27.76905,
+      "longitude": -15.54151,
+      "stationId": "model-eot20-san-agustin"
+    },
+    {
+      "id": "las-burras",
+      "regionId": "ES.53",
+      "name": "Las Burras",
+      "area": "Gran Canaria",
+      "latitude": 27.76393,
+      "longitude": -15.55731,
+      "stationId": "model-eot20-las-burras"
+    },
+    {
+      "id": "ingles",
+      "regionId": "ES.53",
+      "name": "Playa del Inglés",
+      "area": "Gran Canaria",
+      "latitude": 27.74935,
+      "longitude": -15.56878,
+      "stationId": "model-eot20-ingles"
+    },
+    {
+      "id": "maspalomas",
+      "regionId": "ES.53",
+      "name": "Maspalomas",
+      "area": "Gran Canaria",
+      "latitude": 27.73505,
+      "longitude": -15.59811,
+      "stationId": "model-eot20-maspalomas"
+    },
+    {
+      "id": "meloneras",
+      "regionId": "ES.53",
+      "name": "Meloneras",
+      "area": "Gran Canaria",
+      "latitude": 27.74469,
+      "longitude": -15.61191,
+      "stationId": "model-eot20-meloneras"
+    },
+    {
+      "id": "pasito-blanco",
+      "regionId": "ES.53",
+      "name": "Pasito Blanco",
+      "area": "Gran Canaria",
+      "latitude": 27.74886,
+      "longitude": -15.62092,
+      "stationId": "model-eot20-pasito-blanco"
+    },
+    {
+      "id": "tauro",
+      "regionId": "ES.53",
+      "name": "Playa de Tauro",
+      "area": "Gran Canaria",
+      "latitude": 27.79555,
+      "longitude": -15.72781,
+      "stationId": "model-eot20-tauro"
+    },
+    {
+      "id": "puerto-rico",
+      "regionId": "ES.53",
+      "name": "Puerto Rico",
+      "area": "Gran Canaria",
+      "latitude": 27.78445,
+      "longitude": -15.71372,
+      "stationId": "model-eot20-puerto-rico"
+    },
+    {
+      "id": "amadores",
+      "regionId": "ES.53",
+      "name": "Amadores",
+      "area": "Gran Canaria",
+      "latitude": 27.79037,
+      "longitude": -15.72436,
+      "stationId": "model-eot20-amadores"
+    },
+    {
+      "id": "taurito",
+      "regionId": "ES.53",
+      "name": "Taurito",
+      "area": "Gran Canaria",
+      "latitude": 27.81428,
+      "longitude": -15.75329,
+      "stationId": "model-eot20-taurito"
+    },
+    {
+      "id": "puerto-mogan",
+      "regionId": "ES.53",
+      "name": "Puerto de Mogán",
+      "area": "Gran Canaria",
+      "latitude": 27.81804,
+      "longitude": -15.76311,
+      "stationId": "model-eot20-puerto-mogan"
+    },
+    {
+      "id": "puerto-nieves",
+      "regionId": "ES.53",
+      "name": "Puerto de las Nieves",
+      "area": "Gran Canaria",
+      "latitude": 28.10052,
+      "longitude": -15.70962,
+      "stationId": "model-eot20-puerto-nieves"
+    },
+    {
+      "id": "sardina",
+      "regionId": "ES.53",
+      "name": "Sardina del Norte",
+      "area": "Gran Canaria",
+      "latitude": 28.15207,
+      "longitude": -15.69656,
+      "stationId": "model-eot20-sardina"
+    },
+    {
+      "id": "banaderos",
+      "regionId": "ES.53",
+      "name": "El Puertillo (Bañaderos)",
+      "area": "Gran Canaria",
+      "latitude": 28.15147,
+      "longitude": -15.53447,
+      "stationId": "model-eot20-banaderos"
+    },
+    {
+      "id": "dunas-de-corralejo",
+      "regionId": "ES.53",
+      "name": "Dunas de Corralejo",
+      "area": "Fuerteventura",
+      "latitude": 28.7152,
+      "longitude": -13.8393,
+      "stationId": "model-eot20-dunas-de-corralejo"
+    },
+    {
+      "id": "las-salinas",
+      "regionId": "ES.53",
+      "name": "Las Salinas",
+      "area": "Lanzarote",
+      "latitude": 28.9994,
+      "longitude": -13.4843,
+      "stationId": "model-eot20-las-salinas"
+    },
+    {
+      "id": "playa-de-ancon-chico",
+      "regionId": "ES.53",
+      "name": "Playa de Ancón Chico",
+      "area": "La Gomera",
+      "latitude": 28.2171,
+      "longitude": -17.2674,
+      "stationId": "model-eot20-playa-de-ancon-chico"
+    },
+    {
+      "id": "playa-y-fuente-de-tejiguel",
+      "regionId": "ES.53",
+      "name": "Playa y Fuente de Tejigüel",
+      "area": "La Gomera",
+      "latitude": 28.1631,
+      "longitude": -17.1499,
+      "stationId": "model-eot20-playa-y-fuente-de-tejiguel"
+    },
+    {
+      "id": "playa-majona",
+      "regionId": "ES.53",
+      "name": "Playa Majona",
+      "area": "La Gomera",
+      "latitude": 28.1521,
+      "longitude": -17.1234,
+      "stationId": "model-eot20-playa-majona"
+    },
+    {
+      "id": "playa-molino",
+      "regionId": "ES.53",
+      "name": "Playa Molino",
+      "area": "La Gomera",
+      "latitude": 28.1543,
+      "longitude": -17.1301,
+      "stationId": "model-eot20-playa-molino"
+    },
+    {
+      "id": "playa-de-cascante",
+      "regionId": "ES.53",
+      "name": "Playa de Cascante",
+      "area": "La Gomera",
+      "latitude": 28.045,
+      "longitude": -17.1627,
+      "stationId": "model-eot20-playa-de-cascante"
+    },
+    {
+      "id": "las-salinas-2",
+      "regionId": "ES.53",
+      "name": "Las Salinas",
+      "area": "La Gomera",
+      "latitude": 28.0697,
+      "longitude": -17.3184,
+      "stationId": "model-eot20-las-salinas-2"
+    },
+    {
+      "id": "la-raja",
+      "regionId": "ES.53",
+      "name": "La Raja",
+      "area": "La Gomera",
+      "latitude": 28.1857,
+      "longitude": -17.3289,
+      "stationId": "model-eot20-la-raja"
+    },
+    {
+      "id": "playa-del-remo",
+      "regionId": "ES.53",
+      "name": "Playa del Remo",
+      "area": "La Gomera",
+      "latitude": 28.2092,
+      "longitude": -17.2899,
+      "stationId": "model-eot20-playa-del-remo"
+    },
+    {
+      "id": "charco-el-romantico",
+      "regionId": "ES.53",
+      "name": "Charco El Romantico",
+      "area": "Tenerife",
+      "latitude": 28.3768,
+      "longitude": -16.7962,
+      "stationId": "model-eot20-charco-el-romantico"
+    },
+    {
+      "id": "playa-el-cabezo",
+      "regionId": "ES.53",
+      "name": "Playa El Cabezo",
+      "area": "Tenerife",
+      "latitude": 28.099,
+      "longitude": -16.7563,
+      "stationId": "model-eot20-playa-el-cabezo"
+    },
+    {
+      "id": "playa-del-medano",
+      "regionId": "ES.53",
+      "name": "Playa del Médano",
+      "area": "Tenerife",
+      "latitude": 28.0427,
+      "longitude": -16.5407,
+      "stationId": "model-eot20-playa-del-medano"
+    },
+    {
+      "id": "playa-de-mendez",
+      "regionId": "ES.53",
+      "name": "Playa de Mendez",
+      "area": "Tenerife",
+      "latitude": 28.2,
+      "longitude": -16.8278,
+      "stationId": "model-eot20-playa-de-mendez"
+    },
+    {
+      "id": "playa-del-pozo",
+      "regionId": "ES.53",
+      "name": "Playa del Pozo",
+      "area": "El Hierro",
+      "latitude": 27.7288,
+      "longitude": -17.9489,
+      "stationId": "model-eot20-playa-del-pozo"
+    },
+    {
+      "id": "matas-bay-el-rancho-beach",
+      "regionId": "ES.53",
+      "name": "Matas Bay - El Rancho Beach",
+      "area": "Fuerteventura",
+      "latitude": 28.1713,
+      "longitude": -14.2037,
+      "stationId": "model-eot20-matas-bay-el-rancho-beach"
+    },
+    {
+      "id": "playa-de-el-hierro",
+      "regionId": "ES.53",
+      "name": "Playa de El Hierro",
+      "area": "Fuerteventura",
+      "latitude": 28.7529,
+      "longitude": -13.9003,
+      "stationId": "model-eot20-playa-de-el-hierro"
+    },
+    {
+      "id": "playa-de-las-arenitas",
+      "regionId": "ES.53",
+      "name": "Playa de Las Arenitas",
+      "area": "Tenerife",
+      "latitude": 28.3009,
+      "longitude": -16.3677,
+      "stationId": "model-eot20-playa-de-las-arenitas"
+    },
+    {
+      "id": "la-escalonada",
+      "regionId": "ES.53",
+      "name": "La Escalonada",
+      "area": "Tenerife",
+      "latitude": 28.3717,
+      "longitude": -16.7682,
+      "stationId": "model-eot20-la-escalonada"
+    },
+    {
+      "id": "playa-de-los-incendios",
+      "regionId": "ES.53",
+      "name": "Playa de los Incendios",
+      "area": "La Gomera",
+      "latitude": 28.1683,
+      "longitude": -17.1563,
+      "stationId": "model-eot20-playa-de-los-incendios"
+    },
+    {
+      "id": "playa-del-salmo",
+      "regionId": "ES.53",
+      "name": "Playa del Salmo",
+      "area": "Fuerteventura",
+      "latitude": 28.1026,
+      "longitude": -14.2712,
+      "stationId": "model-eot20-playa-del-salmo"
+    },
+    {
+      "id": "poris-de-puntagorda",
+      "regionId": "ES.53",
+      "name": "Porís de Puntagorda",
+      "area": "La Palma",
+      "latitude": 28.7532,
+      "longitude": -18.0043,
+      "stationId": "model-eot20-poris-de-puntagorda"
+    },
+    {
+      "id": "las-cucharas",
+      "regionId": "ES.53",
+      "name": "Las Cucharas",
+      "area": "Lanzarote",
+      "latitude": 28.9983,
+      "longitude": -13.4883,
+      "stationId": "model-eot20-las-cucharas"
+    },
+    {
+      "id": "playa-de-la-hilerita",
+      "regionId": "ES.53",
+      "name": "Playa de la Hilerita",
+      "area": "La Palma",
+      "latitude": 28.4641,
+      "longitude": -17.8582,
+      "stationId": "model-eot20-playa-de-la-hilerita"
+    },
+    {
+      "id": "playa-risco-del-paso",
+      "regionId": "ES.53",
+      "name": "Playa Risco del Paso",
+      "area": "Fuerteventura",
+      "latitude": 28.1108,
+      "longitude": -14.2638,
+      "stationId": "model-eot20-playa-risco-del-paso"
+    },
+    {
+      "id": "la-playa-es-tuya",
+      "regionId": "ES.53",
+      "name": "La playa es tuya",
+      "area": "Tenerife",
+      "latitude": 28.4586,
+      "longitude": -16.4638,
+      "stationId": "model-eot20-la-playa-es-tuya"
+    },
+    {
+      "id": "coco-beach",
+      "regionId": "ES.53",
+      "name": "Coco Beach",
+      "area": "Tenerife",
+      "latitude": 28.0739,
+      "longitude": -16.7272,
+      "stationId": "model-eot20-coco-beach"
+    },
+    {
+      "id": "playa-mujeres",
+      "regionId": "ES.53",
+      "name": "Playa Mujeres",
+      "area": "Lanzarote",
+      "latitude": 28.853,
+      "longitude": -13.7929,
+      "stationId": "model-eot20-playa-mujeres"
+    },
+    {
+      "id": "playa-caleta-del-congrio",
+      "regionId": "ES.53",
+      "name": "Playa Caleta del Congrio",
+      "area": "Lanzarote",
+      "latitude": 28.8417,
+      "longitude": -13.7846,
+      "stationId": "model-eot20-playa-caleta-del-congrio"
+    },
+    {
+      "id": "playa-del-camison",
+      "regionId": "ES.53",
+      "name": "Playa del Camison",
+      "area": "Tenerife",
+      "latitude": 28.0527,
+      "longitude": -16.7316,
+      "stationId": "model-eot20-playa-del-camison"
+    },
+    {
+      "id": "playa-de-las-vistas",
+      "regionId": "ES.53",
+      "name": "Playa de Las Vistas",
+      "area": "Tenerife",
+      "latitude": 28.0511,
+      "longitude": -16.7246,
+      "stationId": "model-eot20-playa-de-las-vistas"
+    },
+    {
+      "id": "playa-de-troya",
+      "regionId": "ES.53",
+      "name": "Playa de Troya",
+      "area": "Tenerife",
+      "latitude": 28.0684,
+      "longitude": -16.7333,
+      "stationId": "model-eot20-playa-de-troya"
+    },
+    {
+      "id": "playa-de-los-roques",
+      "regionId": "ES.53",
+      "name": "Playa de los Roques",
+      "area": "Tenerife",
+      "latitude": 28.4041,
+      "longitude": -16.5737,
+      "stationId": "model-eot20-playa-de-los-roques"
+    },
+    {
+      "id": "playa-chica",
+      "regionId": "ES.53",
+      "name": "Playa Chica",
+      "area": "Tenerife",
+      "latitude": 28.2371,
+      "longitude": -16.8427,
+      "stationId": "model-eot20-playa-chica"
+    },
+    {
+      "id": "playa-la-pinta",
+      "regionId": "ES.53",
+      "name": "Playa La Pinta",
+      "area": "Tenerife",
+      "latitude": 28.0799,
+      "longitude": -16.7355,
+      "stationId": "model-eot20-playa-la-pinta"
+    },
+    {
+      "id": "playa-esmeralda",
+      "regionId": "ES.53",
+      "name": "Playa Esmeralda",
+      "area": "Fuerteventura",
+      "latitude": 28.1299,
+      "longitude": -14.245,
+      "stationId": "model-eot20-playa-esmeralda"
+    },
+    {
+      "id": "playa-de-papagayo",
+      "regionId": "ES.53",
+      "name": "Playa de Papagayo",
+      "area": "Lanzarote",
+      "latitude": 28.8425,
+      "longitude": -13.7883,
+      "stationId": "model-eot20-playa-de-papagayo"
+    },
+    {
+      "id": "playa-del-pozo-2",
+      "regionId": "ES.53",
+      "name": "Playa del Pozo",
+      "area": "Lanzarote",
+      "latitude": 28.8475,
+      "longitude": -13.7897,
+      "stationId": "model-eot20-playa-del-pozo-2"
+    },
+    {
+      "id": "playa-de-masca",
+      "regionId": "ES.53",
+      "name": "Playa de Masca",
+      "area": "Tenerife",
+      "latitude": 28.2872,
+      "longitude": -16.862,
+      "stationId": "model-eot20-playa-de-masca"
+    },
+    {
+      "id": "playa-el-horno",
+      "regionId": "ES.53",
+      "name": "Playa El Horno",
+      "area": "Tenerife",
+      "latitude": 28.0311,
+      "longitude": -16.5706,
+      "stationId": "model-eot20-playa-el-horno"
+    },
+    {
+      "id": "playa-chica-2",
+      "regionId": "ES.53",
+      "name": "Playa Chica",
+      "area": "Tenerife",
+      "latitude": 28.0295,
+      "longitude": -16.5873,
+      "stationId": "model-eot20-playa-chica-2"
+    },
+    {
+      "id": "playa-de-el-cabezo",
+      "regionId": "ES.53",
+      "name": "Playa de El Cabezo",
+      "area": "Tenerife",
+      "latitude": 28.0453,
+      "longitude": -16.5336,
+      "stationId": "model-eot20-playa-de-el-cabezo"
+    },
+    {
+      "id": "playa-de-las-americas",
+      "regionId": "ES.53",
+      "name": "Playa de las Américas",
+      "area": "Tenerife",
+      "latitude": 28.0621,
+      "longitude": -16.7341,
+      "stationId": "model-eot20-playa-de-las-americas"
+    },
+    {
+      "id": "playa-de-el-bobo",
+      "regionId": "ES.53",
+      "name": "Playa de el Bobo",
+      "area": "Tenerife",
+      "latitude": 28.072,
+      "longitude": -16.733,
+      "stationId": "model-eot20-playa-de-el-bobo"
+    },
+    {
+      "id": "playa-las-galgas",
+      "regionId": "ES.53",
+      "name": "Playa Las Galgas",
+      "area": "Tenerife",
+      "latitude": 28.1217,
+      "longitude": -16.7776,
+      "stationId": "model-eot20-playa-las-galgas"
+    },
+    {
+      "id": "playa-de-la-arena",
+      "regionId": "ES.53",
+      "name": "Playa de la Arena",
+      "area": "Tenerife",
+      "latitude": 28.2297,
+      "longitude": -16.841,
+      "stationId": "model-eot20-playa-de-la-arena"
+    },
+    {
+      "id": "playa-los-guios",
+      "regionId": "ES.53",
+      "name": "Playa Los Guíos",
+      "area": "Tenerife",
+      "latitude": 28.2476,
+      "longitude": -16.8404,
+      "stationId": "model-eot20-playa-los-guios"
+    },
+    {
+      "id": "playa-del-ingles",
+      "regionId": "ES.53",
+      "name": "Playa del Inglés",
+      "area": "La Gomera",
+      "latitude": 28.1011,
+      "longitude": -17.3475,
+      "stationId": "model-eot20-playa-del-ingles"
+    },
+    {
+      "id": "charco-del-conde",
+      "regionId": "ES.53",
+      "name": "Charco del Conde",
+      "area": "La Gomera",
+      "latitude": 28.0857,
+      "longitude": -17.3373,
+      "stationId": "model-eot20-charco-del-conde"
+    },
+    {
+      "id": "playa-de-vueltas",
+      "regionId": "ES.53",
+      "name": "Playa de Vueltas",
+      "area": "La Gomera",
+      "latitude": 28.0824,
+      "longitude": -17.3323,
+      "stationId": "model-eot20-playa-de-vueltas"
+    },
+    {
+      "id": "playa-de-vallehermoso",
+      "regionId": "ES.53",
+      "name": "Playa de Vallehermoso",
+      "area": "La Gomera",
+      "latitude": 28.2031,
+      "longitude": -17.2521,
+      "stationId": "model-eot20-playa-de-vallehermoso"
+    },
+    {
+      "id": "playa-de-tapahuga",
+      "regionId": "ES.53",
+      "name": "Playa de Tapahuga",
+      "area": "La Gomera",
+      "latitude": 28.0347,
+      "longitude": -17.1834,
+      "stationId": "model-eot20-playa-de-tapahuga"
+    },
+    {
+      "id": "playa-del-medio",
+      "regionId": "ES.53",
+      "name": "Playa del Medio",
+      "area": "La Gomera",
+      "latitude": 28.0375,
+      "longitude": -17.1805,
+      "stationId": "model-eot20-playa-del-medio"
+    },
+    {
+      "id": "playa-de-las-conchas",
+      "regionId": "ES.53",
+      "name": "Playa de Las Conchas",
+      "area": "Lanzarote",
+      "latitude": 29.2766,
+      "longitude": -13.5155,
+      "stationId": "model-eot20-playa-de-las-conchas"
+    },
+    {
+      "id": "playa-del-verodal",
+      "regionId": "ES.53",
+      "name": "Playa del Verodal",
+      "area": "El Hierro",
+      "latitude": 27.7473,
+      "longitude": -18.1516,
+      "stationId": "model-eot20-playa-del-verodal"
+    },
+    {
+      "id": "playa-echentive",
+      "regionId": "ES.53",
+      "name": "Playa Echentive",
+      "area": "La Palma",
+      "latitude": 28.4589,
+      "longitude": -17.8511,
+      "stationId": "model-eot20-playa-echentive"
+    },
+    {
+      "id": "playa-de-puerto-naos",
+      "regionId": "ES.53",
+      "name": "Playa de Puerto Naos",
+      "area": "La Palma",
+      "latitude": 28.5849,
+      "longitude": -17.9101,
+      "stationId": "model-eot20-playa-de-puerto-naos"
+    },
+    {
+      "id": "playa-los-patos",
+      "regionId": "ES.53",
+      "name": "Playa Los Patos",
+      "area": "Tenerife",
+      "latitude": 28.4208,
+      "longitude": -16.5101,
+      "stationId": "model-eot20-playa-los-patos"
+    },
+    {
+      "id": "playa-de-la-zamora-chica",
+      "regionId": "ES.53",
+      "name": "Playa de la Zamora Chica",
+      "area": "La Palma",
+      "latitude": 28.5148,
+      "longitude": -17.875,
+      "stationId": "model-eot20-playa-de-la-zamora-chica"
+    },
+    {
+      "id": "playa-del-faro",
+      "regionId": "ES.53",
+      "name": "Playa del Faro",
+      "area": "La Palma",
+      "latitude": 28.4558,
+      "longitude": -17.8441,
+      "stationId": "model-eot20-playa-del-faro"
+    },
+    {
+      "id": "punta-larga",
+      "regionId": "ES.53",
+      "name": "Punta Larga",
+      "area": "La Palma",
+      "latitude": 28.4827,
+      "longitude": -17.8683,
+      "stationId": "model-eot20-punta-larga"
+    },
+    {
+      "id": "charco-verde",
+      "regionId": "ES.53",
+      "name": "Charco Verde",
+      "area": "La Palma",
+      "latitude": 28.5725,
+      "longitude": -17.8995,
+      "stationId": "model-eot20-charco-verde"
+    },
+    {
+      "id": "playa-de-martinez-alonso",
+      "regionId": "ES.53",
+      "name": "Playa de Martínez-Alonso",
+      "area": "Tenerife",
+      "latitude": 28.4191,
+      "longitude": -16.5145,
+      "stationId": "model-eot20-playa-de-martinez-alonso"
+    },
+    {
+      "id": "playa-del-ancon",
+      "regionId": "ES.53",
+      "name": "Playa del Ancón",
+      "area": "Tenerife",
+      "latitude": 28.4243,
+      "longitude": -16.5046,
+      "stationId": "model-eot20-playa-del-ancon"
+    },
+    {
+      "id": "playa-las-salinas",
+      "regionId": "ES.53",
+      "name": "Playa las Salinas",
+      "area": "Tenerife",
+      "latitude": 28.1182,
+      "longitude": -16.7743,
+      "stationId": "model-eot20-playa-las-salinas"
+    },
+    {
+      "id": "playa-del-paso",
+      "regionId": "ES.53",
+      "name": "Playa del Paso",
+      "area": "Lanzarote",
+      "latitude": 28.9971,
+      "longitude": -13.8304,
+      "stationId": "model-eot20-playa-del-paso"
+    },
+    {
+      "id": "playa-de-bajamar",
+      "regionId": "ES.53",
+      "name": "Playa de Bajamar",
+      "area": "La Palma",
+      "latitude": 28.6703,
+      "longitude": -17.7689,
+      "stationId": "neaps-ticon-scruz_d_palma-206b-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-la-nea",
+      "regionId": "ES.53",
+      "name": "Playa La Nea",
+      "area": "Tenerife",
+      "latitude": 28.404,
+      "longitude": -16.3176,
+      "stationId": "model-eot20-playa-la-nea"
+    },
+    {
+      "id": "playa-de-los-abriguitos",
+      "regionId": "ES.53",
+      "name": "Playa de los Abriguitos",
+      "area": "Tenerife",
+      "latitude": 28.1431,
+      "longitude": -16.4389,
+      "stationId": "model-eot20-playa-de-los-abriguitos"
+    },
+    {
+      "id": "radazul",
+      "regionId": "ES.53",
+      "name": "Radazul",
+      "area": "Tenerife",
+      "latitude": 28.4018,
+      "longitude": -16.3265,
+      "stationId": "model-eot20-radazul"
+    },
+    {
+      "id": "playa-de-puerto",
+      "regionId": "ES.53",
+      "name": "Playa de Puerto",
+      "area": "Tenerife",
+      "latitude": 28.4177,
+      "longitude": -16.5504,
+      "stationId": "model-eot20-playa-de-puerto"
+    },
+    {
+      "id": "playa-de-la-espindola",
+      "regionId": "ES.53",
+      "name": "Playa de La Espindola",
+      "area": "La Palma",
+      "latitude": 28.8107,
+      "longitude": -17.7635,
+      "stationId": "model-eot20-playa-de-la-espindola"
+    },
+    {
+      "id": "playa-de-los-monjas",
+      "regionId": "ES.53",
+      "name": "Playa de Los Monjas",
+      "area": "La Palma",
+      "latitude": 28.5754,
+      "longitude": -17.9054,
+      "stationId": "model-eot20-playa-de-los-monjas"
+    },
+    {
+      "id": "playa-de-nogales",
+      "regionId": "ES.53",
+      "name": "Playa de Nogales",
+      "area": "La Palma",
+      "latitude": 28.7601,
+      "longitude": -17.7402,
+      "stationId": "model-eot20-playa-de-nogales"
+    },
+    {
+      "id": "caleta-de-negros",
+      "regionId": "ES.53",
+      "name": "Caleta de Negros",
+      "area": "Tenerife",
+      "latitude": 28.4534,
+      "longitude": -16.2539,
+      "stationId": "neaps-ticon-tenerife-228a-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-de-san-marcos",
+      "regionId": "ES.53",
+      "name": "Playa de San Marcos",
+      "area": "Tenerife",
+      "latitude": 28.378,
+      "longitude": -16.7238,
+      "stationId": "model-eot20-playa-de-san-marcos"
+    },
+    {
+      "id": "playa-grande",
+      "regionId": "ES.53",
+      "name": "Playa Grande",
+      "area": "Tenerife",
+      "latitude": 28.1526,
+      "longitude": -16.4317,
+      "stationId": "model-eot20-playa-grande"
+    },
+    {
+      "id": "playa-la-hornilla",
+      "regionId": "ES.53",
+      "name": "Playa La Hornilla",
+      "area": "Tenerife",
+      "latitude": 28.3577,
+      "longitude": -16.3688,
+      "stationId": "model-eot20-playa-la-hornilla"
+    },
+    {
+      "id": "playa-de-la-viuda",
+      "regionId": "ES.53",
+      "name": "Playa de la Viuda",
+      "area": "Tenerife",
+      "latitude": 28.3413,
+      "longitude": -16.3674,
+      "stationId": "model-eot20-playa-de-la-viuda"
+    },
+    {
+      "id": "playa-del-cabezo",
+      "regionId": "ES.53",
+      "name": "Playa del Cabezo",
+      "area": "Tenerife",
+      "latitude": 28.2915,
+      "longitude": -16.377,
+      "stationId": "model-eot20-playa-del-cabezo"
+    },
+    {
+      "id": "playa-de-la-veta",
+      "regionId": "ES.53",
+      "name": "Playa de la Veta",
+      "area": "La Palma",
+      "latitude": 28.7219,
+      "longitude": -17.9796,
+      "stationId": "model-eot20-playa-de-la-veta"
+    },
+    {
+      "id": "playa-el-poris",
+      "regionId": "ES.53",
+      "name": "Playa el Porís",
+      "area": "Tenerife",
+      "latitude": 28.1643,
+      "longitude": -16.4315,
+      "stationId": "model-eot20-playa-el-poris"
+    },
+    {
+      "id": "el-duque-norte",
+      "regionId": "ES.53",
+      "name": "El Duque Norte",
+      "area": "Tenerife",
+      "latitude": 28.093,
+      "longitude": -16.748,
+      "stationId": "model-eot20-el-duque-norte"
+    },
+    {
+      "id": "playa-de-castro",
+      "regionId": "ES.53",
+      "name": "Playa de Castro",
+      "area": "Tenerife",
+      "latitude": 28.3977,
+      "longitude": -16.5926,
+      "stationId": "model-eot20-playa-de-castro"
+    },
+    {
+      "id": "la-enramada",
+      "regionId": "ES.53",
+      "name": "La Enramada",
+      "area": "Tenerife",
+      "latitude": 28.0974,
+      "longitude": -16.7519,
+      "stationId": "model-eot20-la-enramada"
+    },
+    {
+      "id": "el-puertito",
+      "regionId": "ES.53",
+      "name": "El Puertito",
+      "area": "La Palma",
+      "latitude": 28.4997,
+      "longitude": -17.8127,
+      "stationId": "model-eot20-el-puertito"
+    },
+    {
+      "id": "playa-de-arriba-o-las-bajas",
+      "regionId": "ES.53",
+      "name": "Playa de Arriba o Las Bajas",
+      "area": "Tenerife",
+      "latitude": 28.2847,
+      "longitude": -16.3825,
+      "stationId": "model-eot20-playa-de-arriba-o-las-bajas"
+    },
+    {
+      "id": "playa-del-callejoncito",
+      "regionId": "ES.53",
+      "name": "Playa del Callejoncito",
+      "area": "La Palma",
+      "latitude": 28.8146,
+      "longitude": -17.9719,
+      "stationId": "model-eot20-playa-del-callejoncito"
+    },
+    {
+      "id": "playa-de-la-cueva-del-agua",
+      "regionId": "ES.53",
+      "name": "Playa de la Cueva del Agua",
+      "area": "Tenerife",
+      "latitude": 28.5181,
+      "longitude": -16.1673,
+      "stationId": "model-eot20-playa-de-la-cueva-del-agua"
+    },
+    {
+      "id": "playa-chica-3",
+      "regionId": "ES.53",
+      "name": "Playa Chica",
+      "area": "Tenerife",
+      "latitude": 28.5152,
+      "longitude": -16.1732,
+      "stationId": "model-eot20-playa-chica-3"
+    },
+    {
+      "id": "playa-del-jablillo",
+      "regionId": "ES.53",
+      "name": "Playa del Jablillo",
+      "area": "Lanzarote",
+      "latitude": 28.993,
+      "longitude": -13.4897,
+      "stationId": "neaps-ticon-arrecife-arre-esp-ieo"
+    },
+    {
+      "id": "el-puertito-2",
+      "regionId": "ES.53",
+      "name": "El Puertito",
+      "area": "Tenerife",
+      "latitude": 28.1136,
+      "longitude": -16.7683,
+      "stationId": "model-eot20-el-puertito-2"
+    },
+    {
+      "id": "playa-de-ocadila",
+      "regionId": "ES.53",
+      "name": "Playa de Ocadila",
+      "area": "Tenerife",
+      "latitude": 28.5695,
+      "longitude": -16.2962,
+      "stationId": "model-eot20-playa-de-ocadila"
+    },
+    {
+      "id": "playa-charco-del-musgo",
+      "regionId": "ES.53",
+      "name": "Playa Charco del Musgo",
+      "area": "Tenerife",
+      "latitude": 28.3785,
+      "longitude": -16.361,
+      "stationId": "model-eot20-playa-charco-del-musgo"
+    },
+    {
+      "id": "playa-de-montana-roja",
+      "regionId": "ES.53",
+      "name": "Playa de Montaña Roja",
+      "area": "Tenerife",
+      "latitude": 28.0367,
+      "longitude": -16.5428,
+      "stationId": "model-eot20-playa-de-montana-roja"
+    },
+    {
+      "id": "playa-la-calera",
+      "regionId": "ES.53",
+      "name": "Playa La Calera",
+      "area": "La Gomera",
+      "latitude": 28.0933,
+      "longitude": -17.3416,
+      "stationId": "model-eot20-playa-la-calera"
+    },
+    {
+      "id": "bahia-de-timijiraque",
+      "regionId": "ES.53",
+      "name": "Bahía de Timijiraque",
+      "area": "El Hierro",
+      "latitude": 27.7701,
+      "longitude": -17.9146,
+      "stationId": "model-eot20-bahia-de-timijiraque"
+    },
+    {
+      "id": "playa-de-la-cueva",
+      "regionId": "ES.53",
+      "name": "Playa de La Cueva",
+      "area": "La Gomera",
+      "latitude": 28.0907,
+      "longitude": -17.1054,
+      "stationId": "model-eot20-playa-de-la-cueva"
+    },
+    {
+      "id": "playa-de-avalo",
+      "regionId": "ES.53",
+      "name": "Playa de Ávalo",
+      "area": "La Gomera",
+      "latitude": 28.1116,
+      "longitude": -17.1057,
+      "stationId": "model-eot20-playa-de-avalo"
+    },
+    {
+      "id": "playa-de-la-caleta-de-hermigua",
+      "regionId": "ES.53",
+      "name": "Playa de la Caleta de Hermigua",
+      "area": "La Gomera",
+      "latitude": 28.1735,
+      "longitude": -17.1664,
+      "stationId": "model-eot20-playa-de-la-caleta-de-hermigua"
+    },
+    {
+      "id": "playa-de-la-guancha",
+      "regionId": "ES.53",
+      "name": "Playa de la Guancha",
+      "area": "La Gomera",
+      "latitude": 28.0732,
+      "longitude": -17.1292,
+      "stationId": "model-eot20-playa-de-la-guancha"
+    },
+    {
+      "id": "playa-amarilla",
+      "regionId": "ES.53",
+      "name": "Playa Amarilla",
+      "area": "Tenerife",
+      "latitude": 28.0226,
+      "longitude": -16.6102,
+      "stationId": "model-eot20-playa-amarilla"
+    },
+    {
+      "id": "playa-de-santiago",
+      "regionId": "ES.53",
+      "name": "Playa de Santiago",
+      "area": "La Gomera",
+      "latitude": 28.028,
+      "longitude": -17.1975,
+      "stationId": "model-eot20-playa-de-santiago"
+    },
+    {
+      "id": "playa-de-fanabe",
+      "regionId": "ES.53",
+      "name": "Playa de Fañabe",
+      "area": "Tenerife",
+      "latitude": 28.0852,
+      "longitude": -16.7377,
+      "stationId": "model-eot20-playa-de-fanabe"
+    },
+    {
+      "id": "playa-de-san-sebastian",
+      "regionId": "ES.53",
+      "name": "Playa de San Sebastián",
+      "area": "La Gomera",
+      "latitude": 28.0874,
+      "longitude": -17.1129,
+      "stationId": "model-eot20-playa-de-san-sebastian"
+    },
+    {
+      "id": "playa-de-alojera",
+      "regionId": "ES.53",
+      "name": "Playa de Alojera",
+      "area": "La Gomera",
+      "latitude": 28.1637,
+      "longitude": -17.3348,
+      "stationId": "model-eot20-playa-de-alojera"
+    },
+    {
+      "id": "playa-del-castillo",
+      "regionId": "ES.53",
+      "name": "Playa del Castillo",
+      "area": "Fuerteventura",
+      "latitude": 28.6767,
+      "longitude": -14.009,
+      "stationId": "model-eot20-playa-del-castillo"
+    },
+    {
+      "id": "piedra-playa",
+      "regionId": "ES.53",
+      "name": "Piedra Playa",
+      "area": "Fuerteventura",
+      "latitude": 28.6734,
+      "longitude": -14.0096,
+      "stationId": "model-eot20-piedra-playa"
+    },
+    {
+      "id": "playa-del-moro",
+      "regionId": "ES.53",
+      "name": "Playa del Moro",
+      "area": "Fuerteventura",
+      "latitude": 28.674,
+      "longitude": -13.8338,
+      "stationId": "model-eot20-playa-del-moro"
+    },
+    {
+      "id": "playa-de-puerto-muelas",
+      "regionId": "ES.53",
+      "name": "Playa de Puerto Muelas",
+      "area": "Lanzarote",
+      "latitude": 28.8438,
+      "longitude": -13.7813,
+      "stationId": "model-eot20-playa-de-puerto-muelas"
+    },
+    {
+      "id": "playa-de-las-calcosas",
+      "regionId": "ES.53",
+      "name": "Playa de las Calcosas",
+      "area": "El Hierro",
+      "latitude": 27.6977,
+      "longitude": -17.9594,
+      "stationId": "model-eot20-playa-de-las-calcosas"
+    },
+    {
+      "id": "playa-cuevas-del-trigo",
+      "regionId": "ES.53",
+      "name": "Playa Cuevas del Trigo",
+      "area": "Tenerife",
+      "latitude": 28.0653,
+      "longitude": -16.5121,
+      "stationId": "model-eot20-playa-cuevas-del-trigo"
+    },
+    {
+      "id": "caleta-de-caballo",
+      "regionId": "ES.53",
+      "name": "caleta de Caballo",
+      "area": "Lanzarote",
+      "latitude": 29.1168,
+      "longitude": -13.6397,
+      "stationId": "model-eot20-caleta-de-caballo"
+    },
+    {
+      "id": "playa-san-juan",
+      "regionId": "ES.53",
+      "name": "Playa San Juan",
+      "area": "Lanzarote",
+      "latitude": 29.1256,
+      "longitude": -13.5752,
+      "stationId": "model-eot20-playa-san-juan"
+    },
+    {
+      "id": "bajo-de-los-sables",
+      "regionId": "ES.53",
+      "name": "Bajo de los Sables",
+      "area": "Lanzarote",
+      "latitude": 29.209,
+      "longitude": -13.4315,
+      "stationId": "model-eot20-bajo-de-los-sables"
+    },
+    {
+      "id": "la-caleta",
+      "regionId": "ES.53",
+      "name": "La Caleta",
+      "area": "Lanzarote",
+      "latitude": 29.2,
+      "longitude": -13.4213,
+      "stationId": "model-eot20-la-caleta"
+    },
+    {
+      "id": "playa-de-la-canteria",
+      "regionId": "ES.53",
+      "name": "Playa de La Cantería",
+      "area": "Lanzarote",
+      "latitude": 29.2248,
+      "longitude": -13.462,
+      "stationId": "model-eot20-playa-de-la-canteria"
+    },
+    {
+      "id": "caleton-blanco",
+      "regionId": "ES.53",
+      "name": "Caletón Blanco",
+      "area": "Lanzarote",
+      "latitude": 29.2163,
+      "longitude": -13.4428,
+      "stationId": "model-eot20-caleton-blanco"
+    },
+    {
+      "id": "caleta-del-guincho",
+      "regionId": "ES.53",
+      "name": "Caleta del Guincho",
+      "area": "Lanzarote",
+      "latitude": 29.1687,
+      "longitude": -13.4277,
+      "stationId": "model-eot20-caleta-del-guincho"
+    },
+    {
+      "id": "playa-de-la-garita",
+      "regionId": "ES.53",
+      "name": "Playa de la Garita",
+      "area": "Lanzarote",
+      "latitude": 29.1261,
+      "longitude": -13.4643,
+      "stationId": "model-eot20-playa-de-la-garita"
+    },
+    {
+      "id": "playa-de-la-madera",
+      "regionId": "ES.53",
+      "name": "Playa de la Madera",
+      "area": "Lanzarote",
+      "latitude": 29.0622,
+      "longitude": -13.7748,
+      "stationId": "model-eot20-playa-de-la-madera"
+    },
+    {
+      "id": "playa-de-la-arena-2",
+      "regionId": "ES.53",
+      "name": "Playa de la Arena",
+      "area": "Lanzarote",
+      "latitude": 28.905,
+      "longitude": -13.7386,
+      "stationId": "model-eot20-playa-de-la-arena-2"
+    },
+    {
+      "id": "playa-el-pozo",
+      "regionId": "ES.53",
+      "name": "Playa El Pozo",
+      "area": "Lanzarote",
+      "latitude": 28.8987,
+      "longitude": -13.7434,
+      "stationId": "model-eot20-playa-el-pozo"
+    },
+    {
+      "id": "playa-quemada",
+      "regionId": "ES.53",
+      "name": "Playa Quemada",
+      "area": "Lanzarote",
+      "latitude": 28.9068,
+      "longitude": -13.734,
+      "stationId": "model-eot20-playa-quemada"
+    },
+    {
+      "id": "playa-la-casa",
+      "regionId": "ES.53",
+      "name": "Playa la casa",
+      "area": "Lanzarote",
+      "latitude": 28.8908,
+      "longitude": -13.7459,
+      "stationId": "model-eot20-playa-la-casa"
+    },
+    {
+      "id": "caleta-larga",
+      "regionId": "ES.53",
+      "name": "Caleta Larga",
+      "area": "Lanzarote",
+      "latitude": 28.8553,
+      "longitude": -13.7723,
+      "stationId": "model-eot20-caleta-larga"
+    },
+    {
+      "id": "playa-flamingo",
+      "regionId": "ES.53",
+      "name": "Playa Flamingo",
+      "area": "Lanzarote",
+      "latitude": 28.8576,
+      "longitude": -13.842,
+      "stationId": "model-eot20-playa-flamingo"
+    },
+    {
+      "id": "caleta-del-mariscadero",
+      "regionId": "ES.53",
+      "name": "Caleta del Mariscadero",
+      "area": "Lanzarote",
+      "latitude": 29.0693,
+      "longitude": -13.7596,
+      "stationId": "model-eot20-caleta-del-mariscadero"
+    },
+    {
+      "id": "caleta-del-mariscadero-2",
+      "regionId": "ES.53",
+      "name": "Caleta del Mariscadero",
+      "area": "Lanzarote",
+      "latitude": 29.0661,
+      "longitude": -13.7622,
+      "stationId": "model-eot20-caleta-del-mariscadero-2"
+    },
+    {
+      "id": "playa-francesa",
+      "regionId": "ES.53",
+      "name": "Playa Francesa",
+      "area": "Lanzarote",
+      "latitude": 29.2199,
+      "longitude": -13.5256,
+      "stationId": "model-eot20-playa-francesa"
+    },
+    {
+      "id": "la-cocina",
+      "regionId": "ES.53",
+      "name": "La Cocina",
+      "area": "Lanzarote",
+      "latitude": 29.2207,
+      "longitude": -13.537,
+      "stationId": "model-eot20-la-cocina"
+    },
+    {
+      "id": "playa-francesa-2",
+      "regionId": "ES.53",
+      "name": "Playa Francesa",
+      "area": "Lanzarote",
+      "latitude": 29.2201,
+      "longitude": -13.5311,
+      "stationId": "model-eot20-playa-francesa-2"
+    },
+    {
+      "id": "playa-del-salado",
+      "regionId": "ES.53",
+      "name": "Playa del Salado",
+      "area": "Lanzarote",
+      "latitude": 29.2263,
+      "longitude": -13.5122,
+      "stationId": "model-eot20-playa-del-salado"
+    },
+    {
+      "id": "playa-de-la-lambra",
+      "regionId": "ES.53",
+      "name": "Playa de La Lambra",
+      "area": "Lanzarote",
+      "latitude": 29.2781,
+      "longitude": -13.4904,
+      "stationId": "model-eot20-playa-de-la-lambra"
+    },
+    {
+      "id": "playa-de-samarines",
+      "regionId": "ES.53",
+      "name": "Playa de Samarines",
+      "area": "Tenerife",
+      "latitude": 28.3464,
+      "longitude": -16.3691,
+      "stationId": "model-eot20-playa-de-samarines"
+    },
+    {
+      "id": "playa-de-la-puntilla",
+      "regionId": "ES.53",
+      "name": "Playa de La Puntilla",
+      "area": "La Gomera",
+      "latitude": 28.0896,
+      "longitude": -17.3398,
+      "stationId": "model-eot20-playa-de-la-puntilla"
+    },
+    {
+      "id": "playa-de-la-arenita",
+      "regionId": "ES.53",
+      "name": "Playa de la Arenita",
+      "area": "Tenerife",
+      "latitude": 28.0256,
+      "longitude": -16.7053,
+      "stationId": "model-eot20-playa-de-la-arenita"
+    },
+    {
+      "id": "playa-de-san-telmo",
+      "regionId": "ES.53",
+      "name": "Playa de San Telmo",
+      "area": "Tenerife",
+      "latitude": 28.4175,
+      "longitude": -16.5466,
+      "stationId": "model-eot20-playa-de-san-telmo"
+    },
+    {
+      "id": "playa-la-carrera",
+      "regionId": "ES.53",
+      "name": "Playa la Carrera",
+      "area": "Tenerife",
+      "latitude": 28.1953,
+      "longitude": -16.8265,
+      "stationId": "model-eot20-playa-la-carrera"
+    },
+    {
+      "id": "playa-de-abama",
+      "regionId": "ES.53",
+      "name": "Playa de Abama",
+      "area": "Tenerife",
+      "latitude": 28.1719,
+      "longitude": -16.8055,
+      "stationId": "model-eot20-playa-de-abama"
+    },
+    {
+      "id": "playa-de-los-tarajales",
+      "regionId": "ES.53",
+      "name": "Playa de los Tarajales",
+      "area": "Tenerife",
+      "latitude": 28.1904,
+      "longitude": -16.8235,
+      "stationId": "model-eot20-playa-de-los-tarajales"
+    },
+    {
+      "id": "playa-de-fonsalia",
+      "regionId": "ES.53",
+      "name": "Playa de Fonsalía",
+      "area": "Tenerife",
+      "latitude": 28.1861,
+      "longitude": -16.8212,
+      "stationId": "model-eot20-playa-de-fonsalia"
+    },
+    {
+      "id": "playa-de-punta-blanca",
+      "regionId": "ES.53",
+      "name": "Playa de Punta Blanca",
+      "area": "Tenerife",
+      "latitude": 28.2139,
+      "longitude": -16.8365,
+      "stationId": "model-eot20-playa-de-punta-blanca"
+    },
+    {
+      "id": "playa-de-san-juan",
+      "regionId": "ES.53",
+      "name": "Playa de San Juan",
+      "area": "Tenerife",
+      "latitude": 28.1781,
+      "longitude": -16.811,
+      "stationId": "model-eot20-playa-de-san-juan"
+    },
+    {
+      "id": "playa-del-barranco-de-erques",
+      "regionId": "ES.53",
+      "name": "Playa del Barranco de Erques",
+      "area": "Tenerife",
+      "latitude": 28.1568,
+      "longitude": -16.8016,
+      "stationId": "model-eot20-playa-del-barranco-de-erques"
+    },
+    {
+      "id": "playa-del-cabrito",
+      "regionId": "ES.53",
+      "name": "Playa del Cabrito",
+      "area": "La Gomera",
+      "latitude": 28.0624,
+      "longitude": -17.1435,
+      "stationId": "model-eot20-playa-del-cabrito"
+    },
+    {
+      "id": "playa-del-gincho",
+      "regionId": "ES.53",
+      "name": "Playa del Gincho",
+      "area": "La Gomera",
+      "latitude": 28.0489,
+      "longitude": -17.1594,
+      "stationId": "model-eot20-playa-del-gincho"
+    },
+    {
+      "id": "playa-de-chinguarime",
+      "regionId": "ES.53",
+      "name": "Playa de Chinguarime",
+      "area": "La Gomera",
+      "latitude": 28.0387,
+      "longitude": -17.1771,
+      "stationId": "model-eot20-playa-de-chinguarime"
+    },
+    {
+      "id": "playa-de-ajabo",
+      "regionId": "ES.53",
+      "name": "Playa de Ajabo",
+      "area": "Tenerife",
+      "latitude": 28.1273,
+      "longitude": -16.782,
+      "stationId": "model-eot20-playa-de-ajabo"
+    },
+    {
+      "id": "playa-de-iguala",
+      "regionId": "ES.53",
+      "name": "Playa de Iguala",
+      "area": "La Gomera",
+      "latitude": 28.0592,
+      "longitude": -17.316,
+      "stationId": "model-eot20-playa-de-iguala"
+    },
+    {
+      "id": "playa-del-fraile",
+      "regionId": "ES.53",
+      "name": "Playa del Fraile",
+      "area": "Tenerife",
+      "latitude": 28.3683,
+      "longitude": -16.8802,
+      "stationId": "model-eot20-playa-del-fraile"
+    },
+    {
+      "id": "playa-de-las-arenas",
+      "regionId": "ES.53",
+      "name": "Playa de las Arenas",
+      "area": "Tenerife",
+      "latitude": 28.3722,
+      "longitude": -16.8708,
+      "stationId": "model-eot20-playa-de-las-arenas"
+    },
+    {
+      "id": "playa-las-mujeres",
+      "regionId": "ES.53",
+      "name": "Playa Las Mujeres",
+      "area": "Tenerife",
+      "latitude": 28.3701,
+      "longitude": -16.8742,
+      "stationId": "model-eot20-playa-las-mujeres"
+    },
+    {
+      "id": "callao-de-la-cochina",
+      "regionId": "ES.53",
+      "name": "Callao de la Cochina",
+      "area": "Tenerife",
+      "latitude": 28.0092,
+      "longitude": -16.6385,
+      "stationId": "model-eot20-callao-de-la-cochina"
+    },
+    {
+      "id": "playa-de-famara",
+      "regionId": "ES.53",
+      "name": "Playa de Famara",
+      "area": "Lanzarote",
+      "latitude": 29.1173,
+      "longitude": -13.5541,
+      "stationId": "model-eot20-playa-de-famara"
+    },
+    {
+      "id": "playa-matagorda",
+      "regionId": "ES.53",
+      "name": "Playa Matagorda",
+      "area": "Lanzarote",
+      "latitude": 28.9439,
+      "longitude": -13.6034,
+      "stationId": "neaps-ticon-arrecife-205a-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-diego-hernandez",
+      "regionId": "ES.53",
+      "name": "Playa Diego Hernandez",
+      "area": "Tenerife",
+      "latitude": 28.1086,
+      "longitude": -16.7612,
+      "stationId": "model-eot20-playa-diego-hernandez"
+    },
+    {
+      "id": "playa-del-muerto",
+      "regionId": "ES.53",
+      "name": "Playa del Muerto",
+      "area": "Tenerife",
+      "latitude": 28.4262,
+      "longitude": -16.2919,
+      "stationId": "model-eot20-playa-del-muerto"
+    },
+    {
+      "id": "playa-de-chimaje",
+      "regionId": "ES.53",
+      "name": "Playa de Chimaje",
+      "area": "Tenerife",
+      "latitude": 28.2468,
+      "longitude": -16.4007,
+      "stationId": "model-eot20-playa-de-chimaje"
+    },
+    {
+      "id": "playa-de-la-jaca",
+      "regionId": "ES.53",
+      "name": "Playa de La Jaca",
+      "area": "Tenerife",
+      "latitude": 28.1207,
+      "longitude": -16.4628,
+      "stationId": "model-eot20-playa-de-la-jaca"
+    },
+    {
+      "id": "playa-las-agujas",
+      "regionId": "ES.53",
+      "name": "Playa las Agujas",
+      "area": "Fuerteventura",
+      "latitude": 28.7284,
+      "longitude": -13.854,
+      "stationId": "model-eot20-playa-las-agujas"
+    },
+    {
+      "id": "bajo-del-medio",
+      "regionId": "ES.53",
+      "name": "Bajo del Medio",
+      "area": "Fuerteventura",
+      "latitude": 28.7314,
+      "longitude": -13.8601,
+      "stationId": "model-eot20-bajo-del-medio"
+    },
+    {
+      "id": "la-concha",
+      "regionId": "ES.53",
+      "name": "La Concha",
+      "area": "Fuerteventura",
+      "latitude": 28.6939,
+      "longitude": -14.0163,
+      "stationId": "model-eot20-la-concha"
+    },
+    {
+      "id": "caletillas",
+      "regionId": "ES.53",
+      "name": "Caletillas",
+      "area": "Fuerteventura",
+      "latitude": 28.7016,
+      "longitude": -14.0171,
+      "stationId": "model-eot20-caletillas"
+    },
+    {
+      "id": "playa-de-beatriz",
+      "regionId": "ES.53",
+      "name": "Playa de Beatriz",
+      "area": "Fuerteventura",
+      "latitude": 28.7276,
+      "longitude": -13.98,
+      "stationId": "model-eot20-playa-de-beatriz"
+    },
+    {
+      "id": "punta-blanca",
+      "regionId": "ES.53",
+      "name": "Punta Blanca",
+      "area": "Fuerteventura",
+      "latitude": 28.7166,
+      "longitude": -14.0011,
+      "stationId": "model-eot20-punta-blanca"
+    },
+    {
+      "id": "playa-del-marfolin",
+      "regionId": "ES.53",
+      "name": "Playa del Marfolín",
+      "area": "Fuerteventura",
+      "latitude": 28.689,
+      "longitude": -14.0126,
+      "stationId": "model-eot20-playa-del-marfolin"
+    },
+    {
+      "id": "punta-gorda",
+      "regionId": "ES.53",
+      "name": "Punta Gorda",
+      "area": "Fuerteventura",
+      "latitude": 28.7132,
+      "longitude": -14.0044,
+      "stationId": "model-eot20-punta-gorda"
+    },
+    {
+      "id": "caleta-del-marrajo",
+      "regionId": "ES.53",
+      "name": "Caleta del Marrajo",
+      "area": "Fuerteventura",
+      "latitude": 28.7109,
+      "longitude": -14.0088,
+      "stationId": "model-eot20-caleta-del-marrajo"
+    },
+    {
+      "id": "el-burro",
+      "regionId": "ES.53",
+      "name": "El Burro",
+      "area": "Fuerteventura",
+      "latitude": 28.6884,
+      "longitude": -13.8322,
+      "stationId": "model-eot20-el-burro"
+    },
+    {
+      "id": "playa",
+      "regionId": "ES.53",
+      "name": "Playa",
+      "area": "Lanzarote",
+      "latitude": 28.933,
+      "longitude": -13.6151,
+      "stationId": "model-eot20-playa"
+    },
+    {
+      "id": "playa-de-matagorda",
+      "regionId": "ES.53",
+      "name": "Playa de Matagorda",
+      "area": "Lanzarote",
+      "latitude": 28.9296,
+      "longitude": -13.6236,
+      "stationId": "model-eot20-playa-de-matagorda"
+    },
+    {
+      "id": "playa-guasimeta",
+      "regionId": "ES.53",
+      "name": "Playa Guasimeta",
+      "area": "Lanzarote",
+      "latitude": 28.9364,
+      "longitude": -13.6094,
+      "stationId": "neaps-ticon-arrecife-205a-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-de-charcon",
+      "regionId": "ES.53",
+      "name": "Playa de Charcón",
+      "area": "La Palma",
+      "latitude": 28.601,
+      "longitude": -17.924,
+      "stationId": "model-eot20-playa-de-charcon"
+    },
+    {
+      "id": "playa-del-majanicho",
+      "regionId": "ES.53",
+      "name": "Playa del Majanicho",
+      "area": "Fuerteventura",
+      "latitude": 28.7391,
+      "longitude": -13.9373,
+      "stationId": "model-eot20-playa-del-majanicho"
+    },
+    {
+      "id": "playa-de-la-rajita",
+      "regionId": "ES.53",
+      "name": "Playa de la Rajita",
+      "area": "Tenerife",
+      "latitude": 28.0619,
+      "longitude": -16.5159,
+      "stationId": "model-eot20-playa-de-la-rajita"
+    },
+    {
+      "id": "playa-de-la-jaquita",
+      "regionId": "ES.53",
+      "name": "Playa de la Jaquita",
+      "area": "Tenerife",
+      "latitude": 28.0501,
+      "longitude": -16.5307,
+      "stationId": "model-eot20-playa-de-la-jaquita"
+    },
+    {
+      "id": "playa-zapata",
+      "regionId": "ES.53",
+      "name": "Playa Zapata",
+      "area": "Tenerife",
+      "latitude": 28.2153,
+      "longitude": -16.4175,
+      "stationId": "model-eot20-playa-zapata"
+    },
+    {
+      "id": "caleta-de-teodoso",
+      "regionId": "ES.53",
+      "name": "Caleta de Teodoso",
+      "area": "Tenerife",
+      "latitude": 28.1367,
+      "longitude": -16.4432,
+      "stationId": "model-eot20-caleta-de-teodoso"
+    },
+    {
+      "id": "playa-de-las-aguas",
+      "regionId": "ES.53",
+      "name": "Playa de las Aguas",
+      "area": "Tenerife",
+      "latitude": 28.3714,
+      "longitude": -16.7509,
+      "stationId": "model-eot20-playa-de-las-aguas"
+    },
+    {
+      "id": "malpei",
+      "regionId": "ES.53",
+      "name": "Malpéi",
+      "area": "Tenerife",
+      "latitude": 28.3741,
+      "longitude": -16.7766,
+      "stationId": "model-eot20-malpei"
+    },
+    {
+      "id": "playa-la-magdalena",
+      "regionId": "ES.53",
+      "name": "Playa la Magdalena",
+      "area": "Tenerife",
+      "latitude": 28.374,
+      "longitude": -16.772,
+      "stationId": "model-eot20-playa-la-magdalena"
+    },
+    {
+      "id": "playa-de-los-troches",
+      "regionId": "ES.53",
+      "name": "Playa de los Troches",
+      "area": "Tenerife",
+      "latitude": 28.5714,
+      "longitude": -16.3136,
+      "stationId": "model-eot20-playa-de-los-troches"
+    },
+    {
+      "id": "callao-de-mendez",
+      "regionId": "ES.53",
+      "name": "Callao de Méndez",
+      "area": "Tenerife",
+      "latitude": 28.401,
+      "longitude": -16.5829,
+      "stationId": "model-eot20-callao-de-mendez"
+    },
+    {
+      "id": "playa-la-martina",
+      "regionId": "ES.53",
+      "name": "Playa la Martina",
+      "area": "La Palma",
+      "latitude": 28.5943,
+      "longitude": -17.7567,
+      "stationId": "model-eot20-playa-la-martina"
+    },
+    {
+      "id": "playa-del-pozo-3",
+      "regionId": "ES.53",
+      "name": "Playa del Pozo",
+      "area": "La Palma",
+      "latitude": 28.5835,
+      "longitude": -17.7601,
+      "stationId": "model-eot20-playa-del-pozo-3"
+    },
+    {
+      "id": "playa-arenas-blancas",
+      "regionId": "ES.53",
+      "name": "Playa Arenas Blancas",
+      "area": "La Palma",
+      "latitude": 28.5693,
+      "longitude": -17.7618,
+      "stationId": "model-eot20-playa-arenas-blancas"
+    },
+    {
+      "id": "playa-de-la-mareta",
+      "regionId": "ES.53",
+      "name": "Playa de la Mareta",
+      "area": "Tenerife",
+      "latitude": 28.031,
+      "longitude": -16.5753,
+      "stationId": "model-eot20-playa-de-la-mareta"
+    },
+    {
+      "id": "playa-de-las-arenas-2",
+      "regionId": "ES.53",
+      "name": "Playa de las Arenas",
+      "area": "La Gomera",
+      "latitude": 28.0749,
+      "longitude": -17.3199,
+      "stationId": "model-eot20-playa-de-las-arenas-2"
+    },
+    {
+      "id": "playa-la-charcada",
+      "regionId": "ES.53",
+      "name": "Playa La Charcada",
+      "area": "Tenerife",
+      "latitude": 28.2949,
+      "longitude": -16.3744,
+      "stationId": "model-eot20-playa-la-charcada"
+    },
+    {
+      "id": "playa-de-pachila",
+      "regionId": "ES.53",
+      "name": "Playa de Pachila",
+      "area": "Tenerife",
+      "latitude": 28.5702,
+      "longitude": -16.2905,
+      "stationId": "model-eot20-playa-de-pachila"
+    },
+    {
+      "id": "rio-calma-artificial-beach",
+      "regionId": "ES.53",
+      "name": "Rio Calma Artificial Beach",
+      "area": "Fuerteventura",
+      "latitude": 28.1671,
+      "longitude": -14.2082,
+      "stationId": "model-eot20-rio-calma-artificial-beach"
+    },
+    {
+      "id": "playa-bastian",
+      "regionId": "ES.53",
+      "name": "Playa Bastián",
+      "area": "Lanzarote",
+      "latitude": 28.9926,
+      "longitude": -13.4958,
+      "stationId": "neaps-ticon-arrecife-arre-esp-ieo"
+    },
+    {
+      "id": "playa-de-los-barqueros",
+      "regionId": "ES.53",
+      "name": "Playa de los Barqueros",
+      "area": "Tenerife",
+      "latitude": 28.3758,
+      "longitude": -16.8601,
+      "stationId": "model-eot20-playa-de-los-barqueros"
+    },
+    {
+      "id": "playa-del-bunker",
+      "regionId": "ES.53",
+      "name": "Playa del Búnker",
+      "area": "Tenerife",
+      "latitude": 28.0577,
+      "longitude": -16.7365,
+      "stationId": "model-eot20-playa-del-bunker"
+    },
+    {
+      "id": "playa-del-chinchorro",
+      "regionId": "ES.53",
+      "name": "Playa del Chinchorro",
+      "area": "Fuerteventura",
+      "latitude": 28.6,
+      "longitude": -13.8258,
+      "stationId": "model-eot20-playa-del-chinchorro"
+    },
+    {
+      "id": "playa-de-las-valdivias",
+      "regionId": "ES.53",
+      "name": "Playa de las Valdivias",
+      "area": "Fuerteventura",
+      "latitude": 28.574,
+      "longitude": -13.8301,
+      "stationId": "model-eot20-playa-de-las-valdivias"
+    },
+    {
+      "id": "playa-moreno",
+      "regionId": "ES.53",
+      "name": "Playa Moreno",
+      "area": "Tenerife",
+      "latitude": 28.384,
+      "longitude": -16.7011,
+      "stationId": "model-eot20-playa-moreno"
+    },
+    {
+      "id": "playa-el-mangon",
+      "regionId": "ES.53",
+      "name": "Playa El Mangón",
+      "area": "La Palma",
+      "latitude": 28.6407,
+      "longitude": -17.9389,
+      "stationId": "model-eot20-playa-el-mangon"
+    },
+    {
+      "id": "playa-del-burro",
+      "regionId": "ES.53",
+      "name": "Playa del Burro",
+      "area": "La Palma",
+      "latitude": 28.5769,
+      "longitude": -17.761,
+      "stationId": "model-eot20-playa-del-burro"
+    },
+    {
+      "id": "playa-de-chigada",
+      "regionId": "ES.53",
+      "name": "Playa de Chigadá",
+      "area": "La Gomera",
+      "latitude": 28.1316,
+      "longitude": -17.1104,
+      "stationId": "model-eot20-playa-de-chigada"
+    },
+    {
+      "id": "playa-del-aguila",
+      "regionId": "ES.53",
+      "name": "Playa del Águila",
+      "area": "La Gomera",
+      "latitude": 28.1354,
+      "longitude": -17.1139,
+      "stationId": "model-eot20-playa-del-aguila"
+    },
+    {
+      "id": "playa-mejias",
+      "regionId": "ES.53",
+      "name": "Playa Mejías",
+      "area": "Lanzarote",
+      "latitude": 29.1201,
+      "longitude": -13.6409,
+      "stationId": "model-eot20-playa-mejias"
+    },
+    {
+      "id": "playa-de-janubio",
+      "regionId": "ES.53",
+      "name": "Playa de Janubio",
+      "area": "Lanzarote",
+      "latitude": 28.9346,
+      "longitude": -13.8306,
+      "stationId": "model-eot20-playa-de-janubio"
+    },
+    {
+      "id": "playa-de-aguadulce",
+      "regionId": "ES.53",
+      "name": "Playa de Aguadulce",
+      "area": "Tenerife",
+      "latitude": 28.3761,
+      "longitude": -16.8075,
+      "stationId": "model-eot20-playa-de-aguadulce"
+    },
+    {
+      "id": "playa-de-los-guinchos",
+      "regionId": "ES.53",
+      "name": "Playa de Los Guinchos",
+      "area": "La Palma",
+      "latitude": 28.6621,
+      "longitude": -17.7636,
+      "stationId": "neaps-ticon-scruz_d_palma-206b-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-de-la-restinga",
+      "regionId": "ES.53",
+      "name": "Playa de La Restinga",
+      "area": "El Hierro",
+      "latitude": 27.6408,
+      "longitude": -17.9802,
+      "stationId": "model-eot20-playa-de-la-restinga"
+    },
+    {
+      "id": "playa-del-callao",
+      "regionId": "ES.53",
+      "name": "Playa del Callao",
+      "area": "Tenerife",
+      "latitude": 28.0413,
+      "longitude": -16.7094,
+      "stationId": "model-eot20-playa-del-callao"
+    },
+    {
+      "id": "playa-de-la-calera",
+      "regionId": "ES.53",
+      "name": "Playa de la Calera",
+      "area": "Fuerteventura",
+      "latitude": 28.7415,
+      "longitude": -13.8276,
+      "stationId": "model-eot20-playa-de-la-calera"
+    },
+    {
+      "id": "santa-cruz-de-la-palma",
+      "regionId": "ES.53",
+      "name": "Santa Cruz de La Palma",
+      "area": "La Palma",
+      "latitude": 28.684,
+      "longitude": -17.7624,
+      "stationId": "neaps-ticon-scruz_d_palma-206b-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-de-azufre",
+      "regionId": "ES.53",
+      "name": "Playa de Azufre",
+      "area": "La Palma",
+      "latitude": 28.5577,
+      "longitude": -17.7713,
+      "stationId": "model-eot20-playa-de-azufre"
+    },
+    {
+      "id": "fondeadero-de-fasnia",
+      "regionId": "ES.53",
+      "name": "Fondeadero de Fasnia",
+      "area": "Tenerife",
+      "latitude": 28.2204,
+      "longitude": -16.4134,
+      "stationId": "model-eot20-fondeadero-de-fasnia"
+    },
+    {
+      "id": "playa-de-las-hermosas",
+      "regionId": "ES.53",
+      "name": "Playa de las Hermosas",
+      "area": "Fuerteventura",
+      "latitude": 28.2371,
+      "longitude": -14.2125,
+      "stationId": "model-eot20-playa-de-las-hermosas"
+    },
+    {
+      "id": "playa-de-la-pared",
+      "regionId": "ES.53",
+      "name": "Playa de la Pared",
+      "area": "Fuerteventura",
+      "latitude": 28.2182,
+      "longitude": -14.2211,
+      "stationId": "model-eot20-playa-de-la-pared"
+    },
+    {
+      "id": "playa-de-la-ballena",
+      "regionId": "ES.53",
+      "name": "Playa de LA BALLENA",
+      "area": "Tenerife",
+      "latitude": 28.0083,
+      "longitude": -16.6516,
+      "stationId": "model-eot20-playa-de-la-ballena"
+    },
+    {
+      "id": "playa-de-gran-tarajal",
+      "regionId": "ES.53",
+      "name": "Playa de Gran Tarajal",
+      "area": "Fuerteventura",
+      "latitude": 28.2113,
+      "longitude": -14.0189,
+      "stationId": "model-eot20-playa-de-gran-tarajal"
+    },
+    {
+      "id": "playa-de-puerto-de-la-estaca",
+      "regionId": "ES.53",
+      "name": "Playa de Puerto de la Estaca",
+      "area": "El Hierro",
+      "latitude": 27.7837,
+      "longitude": -17.9042,
+      "stationId": "model-eot20-playa-de-puerto-de-la-estaca"
+    },
+    {
+      "id": "playa-de-la-tejita-zona-naturista",
+      "regionId": "ES.53",
+      "name": "Playa de la Tejita zona naturista",
+      "area": "Tenerife",
+      "latitude": 28.0291,
+      "longitude": -16.5514,
+      "stationId": "model-eot20-playa-de-la-tejita-zona-naturista"
+    },
+    {
+      "id": "playa-del-trigo",
+      "regionId": "ES.53",
+      "name": "Playa del Trigo",
+      "area": "La Palma",
+      "latitude": 28.7299,
+      "longitude": -17.7307,
+      "stationId": "model-eot20-playa-del-trigo"
+    },
+    {
+      "id": "playa-colmenares",
+      "regionId": "ES.53",
+      "name": "Playa Colmenares",
+      "area": "Tenerife",
+      "latitude": 28.0185,
+      "longitude": -16.6247,
+      "stationId": "model-eot20-playa-colmenares"
+    },
+    {
+      "id": "playa-honda",
+      "regionId": "ES.53",
+      "name": "Playa Honda",
+      "area": "Tenerife",
+      "latitude": 28.1917,
+      "longitude": -16.4253,
+      "stationId": "model-eot20-playa-honda"
+    },
+    {
+      "id": "playa-casas-blancas",
+      "regionId": "ES.53",
+      "name": "Playa Casas Blancas",
+      "area": "Tenerife",
+      "latitude": 28.5788,
+      "longitude": -16.135,
+      "stationId": "model-eot20-playa-casas-blancas"
+    },
+    {
+      "id": "callao-largo",
+      "regionId": "ES.53",
+      "name": "Callao Largo",
+      "area": "La Gomera",
+      "latitude": 28.2006,
+      "longitude": -17.2333,
+      "stationId": "model-eot20-callao-largo"
+    },
+    {
+      "id": "playa-san-marcos",
+      "regionId": "ES.53",
+      "name": "Playa San Marcos",
+      "area": "La Gomera",
+      "latitude": 28.1983,
+      "longitude": -17.1969,
+      "stationId": "model-eot20-playa-san-marcos"
+    },
+    {
+      "id": "playa-de-erese",
+      "regionId": "ES.53",
+      "name": "Playa de Erese",
+      "area": "La Gomera",
+      "latitude": 28.0246,
+      "longitude": -17.2346,
+      "stationId": "model-eot20-playa-de-erese"
+    },
+    {
+      "id": "playa-la-cantera",
+      "regionId": "ES.53",
+      "name": "Playa La Cantera",
+      "area": "La Gomera",
+      "latitude": 28.0357,
+      "longitude": -17.2731,
+      "stationId": "model-eot20-playa-la-cantera"
+    },
+    {
+      "id": "playa-de-la-negra",
+      "regionId": "ES.53",
+      "name": "Playa de la Negra",
+      "area": "La Gomera",
+      "latitude": 28.0466,
+      "longitude": -17.2911,
+      "stationId": "model-eot20-playa-de-la-negra"
+    },
+    {
+      "id": "playa-de-la-rajita-2",
+      "regionId": "ES.53",
+      "name": "Playa de la Rajita",
+      "area": "La Gomera",
+      "latitude": 28.0493,
+      "longitude": -17.2975,
+      "stationId": "model-eot20-playa-de-la-rajita-2"
+    },
+    {
+      "id": "playa-de-argaga",
+      "regionId": "ES.53",
+      "name": "Playa de Argaga",
+      "area": "La Gomera",
+      "latitude": 28.0782,
+      "longitude": -17.3229,
+      "stationId": "model-eot20-playa-de-argaga"
+    },
+    {
+      "id": "playa-de-heredia",
+      "regionId": "ES.53",
+      "name": "Playa de Heredia",
+      "area": "La Gomera",
+      "latitude": 28.1268,
+      "longitude": -17.3428,
+      "stationId": "model-eot20-playa-de-heredia"
+    },
+    {
+      "id": "playa-de-guarinen",
+      "regionId": "ES.53",
+      "name": "Playa de Guariñén",
+      "area": "La Gomera",
+      "latitude": 28.1405,
+      "longitude": -17.3428,
+      "stationId": "model-eot20-playa-de-guarinen"
+    },
+    {
+      "id": "playa-de-negrin",
+      "regionId": "ES.53",
+      "name": "Playa de Negrín",
+      "area": "La Gomera",
+      "latitude": 28.189,
+      "longitude": -17.3252,
+      "stationId": "model-eot20-playa-de-negrin"
+    },
+    {
+      "id": "playa-de-santa-catalina",
+      "regionId": "ES.53",
+      "name": "Playa de Santa Catalina",
+      "area": "La Gomera",
+      "latitude": 28.2026,
+      "longitude": -17.3104,
+      "stationId": "model-eot20-playa-de-santa-catalina"
+    },
+    {
+      "id": "playa-del-arguamul",
+      "regionId": "ES.53",
+      "name": "Playa del Arguamul",
+      "area": "La Gomera",
+      "latitude": 28.207,
+      "longitude": -17.2949,
+      "stationId": "model-eot20-playa-del-arguamul"
+    },
+    {
+      "id": "playa-majona-2",
+      "regionId": "ES.53",
+      "name": "Playa Majona",
+      "area": "La Gomera",
+      "latitude": 28.1441,
+      "longitude": -17.1157,
+      "stationId": "model-eot20-playa-majona-2"
+    },
+    {
+      "id": "playa-roja",
+      "regionId": "ES.53",
+      "name": "Playa Roja",
+      "area": "El Hierro",
+      "latitude": 27.6771,
+      "longitude": -18.0277,
+      "stationId": "model-eot20-playa-roja"
+    },
+    {
+      "id": "playa-charco-de-la-arana",
+      "regionId": "ES.53",
+      "name": "Playa Charco de la Araña",
+      "area": "Tenerife",
+      "latitude": 28.3801,
+      "longitude": -16.8148,
+      "stationId": "model-eot20-playa-charco-de-la-arana"
+    },
+    {
+      "id": "playas-de-granadilla",
+      "regionId": "ES.53",
+      "name": "Playas de Granadilla",
+      "area": "Tenerife",
+      "latitude": 28.0302,
+      "longitude": -16.5625,
+      "stationId": "model-eot20-playas-de-granadilla"
+    },
+    {
+      "id": "playa-del-gomero",
+      "regionId": "ES.53",
+      "name": "Playa del Gomero",
+      "area": "Tenerife",
+      "latitude": 28.3768,
+      "longitude": -16.8027,
+      "stationId": "model-eot20-playa-del-gomero"
+    },
+    {
+      "id": "playa-de-las-maretas",
+      "regionId": "ES.53",
+      "name": "Playa de Las Maretas",
+      "area": "Tenerife",
+      "latitude": 28.0995,
+      "longitude": -16.48,
+      "stationId": "model-eot20-playa-de-las-maretas"
+    },
+    {
+      "id": "playa-de-la-consolacion",
+      "regionId": "ES.53",
+      "name": "Playa de la Consolación",
+      "area": "Tenerife",
+      "latitude": 28.3759,
+      "longitude": -16.7427,
+      "stationId": "model-eot20-playa-de-la-consolacion"
+    },
+    {
+      "id": "playa-tajao",
+      "regionId": "ES.53",
+      "name": "Playa Tajao",
+      "area": "Tenerife",
+      "latitude": 28.1084,
+      "longitude": -16.472,
+      "stationId": "model-eot20-playa-tajao"
+    },
+    {
+      "id": "playa-de-las-malvas",
+      "regionId": "ES.53",
+      "name": "Playa de las Malvas",
+      "area": "Lanzarote",
+      "latitude": 29.0637,
+      "longitude": -13.7669,
+      "stationId": "model-eot20-playa-de-las-malvas"
+    },
+    {
+      "id": "playa-de-tarajales",
+      "regionId": "ES.53",
+      "name": "Playa de Tarajales",
+      "area": "La Palma",
+      "latitude": 28.6484,
+      "longitude": -17.9449,
+      "stationId": "model-eot20-playa-de-tarajales"
+    },
+    {
+      "id": "playa-de-el-puerto",
+      "regionId": "ES.53",
+      "name": "Playa de El Puerto",
+      "area": "La Palma",
+      "latitude": 28.6508,
+      "longitude": -17.9474,
+      "stationId": "model-eot20-playa-de-el-puerto"
+    },
+    {
+      "id": "los-tarajales",
+      "regionId": "ES.53",
+      "name": "Los Tarajales",
+      "area": "Tenerife",
+      "latitude": 28.0467,
+      "longitude": -16.7122,
+      "stationId": "model-eot20-los-tarajales"
+    },
+    {
+      "id": "playa-de-tinizara",
+      "regionId": "ES.53",
+      "name": "Playa de Tinizara",
+      "area": "La Palma",
+      "latitude": 28.74,
+      "longitude": -17.9917,
+      "stationId": "model-eot20-playa-de-tinizara"
+    },
+    {
+      "id": "las-caletillas",
+      "regionId": "ES.53",
+      "name": "Las Caletillas",
+      "area": "Fuerteventura",
+      "latitude": 28.4249,
+      "longitude": -13.8579,
+      "stationId": "model-eot20-las-caletillas"
+    },
+    {
+      "id": "playa-para-perros-el-cabezo",
+      "regionId": "ES.53",
+      "name": "Playa para perros El Cabezo",
+      "area": "Tenerife",
+      "latitude": 28.2888,
+      "longitude": -16.3789,
+      "stationId": "model-eot20-playa-para-perros-el-cabezo"
+    },
+    {
+      "id": "playa-luis-martin",
+      "regionId": "ES.53",
+      "name": "Playa_Luis_Martin",
+      "area": "La Palma",
+      "latitude": 28.7197,
+      "longitude": -17.7341,
+      "stationId": "neaps-ticon-scruz_d_palma-206b-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-de-los-muertes",
+      "regionId": "ES.53",
+      "name": "Playa de los Muertes",
+      "area": "Fuerteventura",
+      "latitude": 28.392,
+      "longitude": -14.1585,
+      "stationId": "model-eot20-playa-de-los-muertes"
+    },
+    {
+      "id": "playa-del-bajo-negro",
+      "regionId": "ES.53",
+      "name": "Playa del Bajo Negro",
+      "area": "Fuerteventura",
+      "latitude": 28.7006,
+      "longitude": -13.8351,
+      "stationId": "model-eot20-playa-del-bajo-negro"
+    },
+    {
+      "id": "playa-del-pozo-4",
+      "regionId": "ES.53",
+      "name": "Playa del Pozo",
+      "area": "Fuerteventura",
+      "latitude": 28.7233,
+      "longitude": -13.8435,
+      "stationId": "model-eot20-playa-del-pozo-4"
+    },
+    {
+      "id": "generoso",
+      "regionId": "ES.53",
+      "name": "Generoso",
+      "area": "Fuerteventura",
+      "latitude": 28.7511,
+      "longitude": -13.8781,
+      "stationId": "model-eot20-generoso"
+    },
+    {
+      "id": "el-hierro",
+      "regionId": "ES.53",
+      "name": "El Hierro",
+      "area": "Fuerteventura",
+      "latitude": 28.7391,
+      "longitude": -13.9514,
+      "stationId": "model-eot20-el-hierro"
+    },
+    {
+      "id": "la-derecha",
+      "regionId": "ES.53",
+      "name": "La Derecha",
+      "area": "Fuerteventura",
+      "latitude": 28.7415,
+      "longitude": -13.948,
+      "stationId": "model-eot20-la-derecha"
+    },
+    {
+      "id": "caleta-del-rio",
+      "regionId": "ES.53",
+      "name": "Caleta del Rio",
+      "area": "Fuerteventura",
+      "latitude": 28.7099,
+      "longitude": -14.0167,
+      "stationId": "model-eot20-caleta-del-rio"
+    },
+    {
+      "id": "el-barranquillo",
+      "regionId": "ES.53",
+      "name": "El Barranquillo",
+      "area": "Lanzarote",
+      "latitude": 28.9195,
+      "longitude": -13.6447,
+      "stationId": "model-eot20-el-barranquillo"
+    },
+    {
+      "id": "playa-del-aceituno",
+      "regionId": "ES.53",
+      "name": "Playa del Aceituno",
+      "area": "Fuerteventura",
+      "latitude": 28.2075,
+      "longitude": -14.0311,
+      "stationId": "model-eot20-playa-del-aceituno"
+    },
+    {
+      "id": "playa-de-santiago-2",
+      "regionId": "ES.53",
+      "name": "Playa de Santiago",
+      "area": "La Gomera",
+      "latitude": 28.0297,
+      "longitude": -17.192,
+      "stationId": "model-eot20-playa-de-santiago-2"
+    },
+    {
+      "id": "playa-baja-del-ganado",
+      "regionId": "ES.53",
+      "name": "Playa Baja del Ganado",
+      "area": "Lanzarote",
+      "latitude": 29.2635,
+      "longitude": -13.5215,
+      "stationId": "model-eot20-playa-baja-del-ganado"
+    },
+    {
+      "id": "playa-la-coronela",
+      "regionId": "ES.53",
+      "name": "Playa La Coronela",
+      "area": "Tenerife",
+      "latitude": 28.377,
+      "longitude": -16.7308,
+      "stationId": "model-eot20-playa-la-coronela"
+    },
+    {
+      "id": "los-puentes",
+      "regionId": "ES.53",
+      "name": "Los Puentes",
+      "area": "El Hierro",
+      "latitude": 27.8361,
+      "longitude": -17.8996,
+      "stationId": "model-eot20-los-puentes"
+    },
+    {
+      "id": "playa-de-trigo",
+      "regionId": "ES.53",
+      "name": "Playa de Trigo",
+      "area": "La Gomera",
+      "latitude": 28.1719,
+      "longitude": -17.3357,
+      "stationId": "model-eot20-playa-de-trigo"
+    },
+    {
+      "id": "playa-del-pozo-5",
+      "regionId": "ES.53",
+      "name": "Playa del Pozo",
+      "area": "El Hierro",
+      "latitude": 27.6702,
+      "longitude": -17.9723,
+      "stationId": "model-eot20-playa-del-pozo-5"
+    },
+    {
+      "id": "barranco-de-los-conejos",
+      "regionId": "ES.53",
+      "name": "Barranco de los Conejos",
+      "area": "Lanzarote",
+      "latitude": 29.2533,
+      "longitude": -13.4889,
+      "stationId": "model-eot20-barranco-de-los-conejos"
+    },
+    {
+      "id": "playa-del-hoyo",
+      "regionId": "ES.53",
+      "name": "Playa del Hoyo",
+      "area": "La Palma",
+      "latitude": 28.6129,
+      "longitude": -17.7561,
+      "stationId": "model-eot20-playa-del-hoyo"
+    },
+    {
+      "id": "playa-dulce",
+      "regionId": "ES.53",
+      "name": "Playa Dulce",
+      "area": "El Hierro",
+      "latitude": 27.685,
+      "longitude": -17.9668,
+      "stationId": "model-eot20-playa-dulce"
+    },
+    {
+      "id": "playa-de-miguel",
+      "regionId": "ES.53",
+      "name": "Playa de Miguel",
+      "area": "El Hierro",
+      "latitude": 27.6905,
+      "longitude": -17.9629,
+      "stationId": "model-eot20-playa-de-miguel"
+    },
+    {
+      "id": "playa-brava",
+      "regionId": "ES.53",
+      "name": "Playa Brava",
+      "area": "El Hierro",
+      "latitude": 27.681,
+      "longitude": -17.9674,
+      "stationId": "model-eot20-playa-brava"
+    },
+    {
+      "id": "playa-de-la-bombilla",
+      "regionId": "ES.53",
+      "name": "Playa de La Bombilla",
+      "area": "La Palma",
+      "latitude": 28.5917,
+      "longitude": -17.9181,
+      "stationId": "model-eot20-playa-de-la-bombilla"
+    },
+    {
+      "id": "playa-las-coloradas",
+      "regionId": "ES.53",
+      "name": "Playa Las Coloradas",
+      "area": "Fuerteventura",
+      "latitude": 28.0535,
+      "longitude": -14.3676,
+      "stationId": "model-eot20-playa-las-coloradas"
+    },
+    {
+      "id": "playa-de-las-cabras",
+      "regionId": "ES.53",
+      "name": "Playa de las Cabras",
+      "area": "La Palma",
+      "latitude": 28.4656,
+      "longitude": -17.8315,
+      "stationId": "model-eot20-playa-de-las-cabras"
+    },
+    {
+      "id": "playa-de-las-aguas-2",
+      "regionId": "ES.53",
+      "name": "Playa de Las Aguas",
+      "area": "Tenerife",
+      "latitude": 28.3945,
+      "longitude": -16.6385,
+      "stationId": "model-eot20-playa-de-las-aguas-2"
+    },
+    {
+      "id": "playa-de-los-campos",
+      "regionId": "ES.53",
+      "name": "Playa de Los Campos",
+      "area": "Tenerife",
+      "latitude": 28.0299,
+      "longitude": -16.5816,
+      "stationId": "model-eot20-playa-de-los-campos"
+    },
+    {
+      "id": "playa-jardin",
+      "regionId": "ES.53",
+      "name": "Playa Jardín",
+      "area": "Tenerife",
+      "latitude": 28.4126,
+      "longitude": -16.5599,
+      "stationId": "model-eot20-playa-jardin"
+    },
+    {
+      "id": "playa-de-suarez",
+      "regionId": "ES.53",
+      "name": "Playa de Suárez",
+      "area": "La Gomera",
+      "latitude": 28.0427,
+      "longitude": -17.1675,
+      "stationId": "model-eot20-playa-de-suarez"
+    },
+    {
+      "id": "playa-de-agulo",
+      "regionId": "ES.53",
+      "name": "Playa de Agulo",
+      "area": "La Gomera",
+      "latitude": 28.1908,
+      "longitude": -17.1894,
+      "stationId": "model-eot20-playa-de-agulo"
+    },
+    {
+      "id": "playa-del-cangrejo",
+      "regionId": "ES.53",
+      "name": "Playa del Cangrejo",
+      "area": "La Gomera",
+      "latitude": 28.1258,
+      "longitude": -17.1042,
+      "stationId": "model-eot20-playa-del-cangrejo"
+    },
+    {
+      "id": "playa-del-aguila-2",
+      "regionId": "ES.53",
+      "name": "Playa del Águila",
+      "area": "La Gomera",
+      "latitude": 28.1293,
+      "longitude": -17.1062,
+      "stationId": "model-eot20-playa-del-aguila-2"
+    },
+    {
+      "id": "cueva-de-bejira",
+      "regionId": "ES.53",
+      "name": "Cueva de Bejira",
+      "area": "La Gomera",
+      "latitude": 28.2022,
+      "longitude": -17.318,
+      "stationId": "model-eot20-cueva-de-bejira"
+    },
+    {
+      "id": "playa-de-arguamul",
+      "regionId": "ES.53",
+      "name": "Playa de Arguamul",
+      "area": "La Gomera",
+      "latitude": 28.2078,
+      "longitude": -17.299,
+      "stationId": "model-eot20-playa-de-arguamul"
+    },
+    {
+      "id": "playa-de-la-sepultura",
+      "regionId": "ES.53",
+      "name": "Playa de la Sepultura",
+      "area": "La Gomera",
+      "latitude": 28.2008,
+      "longitude": -17.2441,
+      "stationId": "model-eot20-playa-de-la-sepultura"
+    },
+    {
+      "id": "playa-del-ancon-grande",
+      "regionId": "ES.53",
+      "name": "Playa del Ancón Grande",
+      "area": "La Gomera",
+      "latitude": 28.2148,
+      "longitude": -17.2742,
+      "stationId": "model-eot20-playa-del-ancon-grande"
+    },
+    {
+      "id": "playa-de-la-lajita",
+      "regionId": "ES.53",
+      "name": "Playa de La Lajita",
+      "area": "Fuerteventura",
+      "latitude": 28.1775,
+      "longitude": -14.1634,
+      "stationId": "model-eot20-playa-de-la-lajita"
+    },
+    {
+      "id": "playa-piedra-nueva",
+      "regionId": "ES.53",
+      "name": "Playa Piedra Nueva",
+      "area": "La Palma",
+      "latitude": 28.5878,
+      "longitude": -17.7579,
+      "stationId": "model-eot20-playa-piedra-nueva"
+    },
+    {
+      "id": "playa-de-las-coloradas",
+      "regionId": "ES.53",
+      "name": "Playa de las Coloradas",
+      "area": "Lanzarote",
+      "latitude": 28.8583,
+      "longitude": -13.8006,
+      "stationId": "model-eot20-playa-de-las-coloradas"
+    },
+    {
+      "id": "playa-martianez",
+      "regionId": "ES.53",
+      "name": "Playa Martiánez",
+      "area": "Tenerife",
+      "latitude": 28.4184,
+      "longitude": -16.5407,
+      "stationId": "model-eot20-playa-martianez"
+    },
+    {
+      "id": "playa-bollullo",
+      "regionId": "ES.53",
+      "name": "Playa Bollullo",
+      "area": "Tenerife",
+      "latitude": 28.4187,
+      "longitude": -16.5188,
+      "stationId": "model-eot20-playa-bollullo"
+    },
+    {
+      "id": "playa-de-la-fajana",
+      "regionId": "ES.53",
+      "name": "Playa de la Fajana",
+      "area": "Tenerife",
+      "latitude": 28.3986,
+      "longitude": -16.5887,
+      "stationId": "model-eot20-playa-de-la-fajana"
+    },
+    {
+      "id": "playa-del-socorro",
+      "regionId": "ES.53",
+      "name": "Playa del Socorro",
+      "area": "Tenerife",
+      "latitude": 28.3943,
+      "longitude": -16.6031,
+      "stationId": "model-eot20-playa-del-socorro"
+    },
+    {
+      "id": "playa-de-los-roques-2",
+      "regionId": "ES.53",
+      "name": "Playa de los Roques",
+      "area": "Tenerife",
+      "latitude": 28.3956,
+      "longitude": -16.6493,
+      "stationId": "model-eot20-playa-de-los-roques-2"
+    },
+    {
+      "id": "playa-de-la-ballenita",
+      "regionId": "ES.53",
+      "name": "Playa de la Ballenita",
+      "area": "Tenerife",
+      "latitude": 28.3428,
+      "longitude": -16.9192,
+      "stationId": "model-eot20-playa-de-la-ballenita"
+    },
+    {
+      "id": "playa-el-rio",
+      "regionId": "ES.53",
+      "name": "Playa el Rio",
+      "area": "La Palma",
+      "latitude": 28.5188,
+      "longitude": -17.7985,
+      "stationId": "model-eot20-playa-el-rio"
+    },
+    {
+      "id": "los-charcones",
+      "regionId": "ES.53",
+      "name": "Los Charcones",
+      "area": "Lanzarote",
+      "latitude": 28.9172,
+      "longitude": -13.8422,
+      "stationId": "model-eot20-los-charcones"
+    },
+    {
+      "id": "playa-de-santo-domingo",
+      "regionId": "ES.53",
+      "name": "Playa de Santo Domingo",
+      "area": "Tenerife",
+      "latitude": 28.3945,
+      "longitude": -16.6755,
+      "stationId": "model-eot20-playa-de-santo-domingo"
+    },
+    {
+      "id": "playa-el-ancia",
+      "regionId": "ES.53",
+      "name": "Playa El Ancia",
+      "area": "Lanzarote",
+      "latitude": 28.986,
+      "longitude": -13.5084,
+      "stationId": "neaps-ticon-arrecife-arre-esp-ieo"
+    },
+    {
+      "id": "playa-del-llano",
+      "regionId": "ES.53",
+      "name": "Playa del Llano",
+      "area": "Tenerife",
+      "latitude": 28.5227,
+      "longitude": -16.1565,
+      "stationId": "model-eot20-playa-del-llano"
+    },
+    {
+      "id": "playita-del-pescante-de-agulo",
+      "regionId": "ES.53",
+      "name": "Playita del Pescante de Agulo",
+      "area": "La Gomera",
+      "latitude": 28.1943,
+      "longitude": -17.1934,
+      "stationId": "model-eot20-playita-del-pescante-de-agulo"
+    },
+    {
+      "id": "playa-de-los-ojos",
+      "regionId": "ES.53",
+      "name": "Playa de los Ojos",
+      "area": "Fuerteventura",
+      "latitude": 28.0838,
+      "longitude": -14.4926,
+      "stationId": "model-eot20-playa-de-los-ojos"
+    },
+    {
+      "id": "playa-de-toscalitos",
+      "regionId": "ES.53",
+      "name": "Playa de Toscalitos",
+      "area": "Tenerife",
+      "latitude": 28.5367,
+      "longitude": -16.1295,
+      "stationId": "model-eot20-playa-de-toscalitos"
+    },
+    {
+      "id": "playa-de-los-negros",
+      "regionId": "ES.53",
+      "name": "Playa de los Negros",
+      "area": "El Hierro",
+      "latitude": 27.7306,
+      "longitude": -18.1526,
+      "stationId": "model-eot20-playa-de-los-negros"
+    },
+    {
+      "id": "playa-los-llanillos",
+      "regionId": "ES.53",
+      "name": "Playa Los Llanillos",
+      "area": "El Hierro",
+      "latitude": 27.7615,
+      "longitude": -18.0408,
+      "stationId": "model-eot20-playa-los-llanillos"
+    },
+    {
+      "id": "playa-de-los-corrales",
+      "regionId": "ES.53",
+      "name": "Playa de los Corrales",
+      "area": "El Hierro",
+      "latitude": 27.7723,
+      "longitude": -18.0225,
+      "stationId": "model-eot20-playa-de-los-corrales"
+    },
+    {
+      "id": "playa-de-tejeda",
+      "regionId": "ES.53",
+      "name": "Playa de Tejeda",
+      "area": "El Hierro",
+      "latitude": 27.6973,
+      "longitude": -18.0783,
+      "stationId": "model-eot20-playa-de-tejeda"
+    },
+    {
+      "id": "playa-laja-del-corral",
+      "regionId": "ES.53",
+      "name": "Playa Laja del Corral",
+      "area": "Fuerteventura",
+      "latitude": 28.1868,
+      "longitude": -14.1371,
+      "stationId": "model-eot20-playa-laja-del-corral"
+    },
+    {
+      "id": "playa-de-barlovento",
+      "regionId": "ES.53",
+      "name": "Playa de Barlovento",
+      "area": "Fuerteventura",
+      "latitude": 28.5429,
+      "longitude": -13.836,
+      "stationId": "model-eot20-playa-de-barlovento"
+    },
+    {
+      "id": "playa-del-draguillo",
+      "regionId": "ES.53",
+      "name": "Playa del Draguillo",
+      "area": "Tenerife",
+      "latitude": 28.5819,
+      "longitude": -16.1748,
+      "stationId": "model-eot20-playa-del-draguillo"
+    },
+    {
+      "id": "playa-de-bujaren",
+      "regionId": "ES.53",
+      "name": "Playa de Bujarén",
+      "area": "La Palma",
+      "latitude": 28.8267,
+      "longitude": -17.9634,
+      "stationId": "model-eot20-playa-de-bujaren"
+    },
+    {
+      "id": "playa-arenas-blancas-2",
+      "regionId": "ES.53",
+      "name": "Playa Arenas Blancas",
+      "area": "El Hierro",
+      "latitude": 27.7667,
+      "longitude": -18.122,
+      "stationId": "model-eot20-playa-arenas-blancas-2"
+    },
+    {
+      "id": "playa-de-tahodio",
+      "regionId": "ES.53",
+      "name": "Playa de Tahodio",
+      "area": "Tenerife",
+      "latitude": 28.4779,
+      "longitude": -16.2418,
+      "stationId": "neaps-ticon-tenerife-228a-esp-uhslc_rq"
+    },
+    {
+      "id": "playa-las-brujas",
+      "regionId": "ES.53",
+      "name": "Playa las Brujas",
+      "area": "Tenerife",
+      "latitude": 28.5311,
+      "longitude": -16.1389,
+      "stationId": "model-eot20-playa-las-brujas"
+    },
+    {
+      "id": "la-tejita",
+      "regionId": "ES.53",
+      "name": "La Tejita",
+      "area": "Tenerife",
+      "latitude": 28.0311,
+      "longitude": -16.5564,
+      "stationId": "model-eot20-la-tejita"
+    },
+    {
+      "id": "playa-de-tarajales-2",
+      "regionId": "ES.53",
+      "name": "Playa de Tarajales",
+      "area": "La Palma",
+      "latitude": 28.6452,
+      "longitude": -17.9448,
+      "stationId": "model-eot20-playa-de-tarajales-2"
+    },
+    {
+      "id": "la-pena-del-dice",
+      "regionId": "ES.53",
+      "name": "La Peña del Dice",
+      "area": "Lanzarote",
+      "latitude": 28.9198,
+      "longitude": -13.6487,
+      "stationId": "model-eot20-la-pena-del-dice"
+    },
+    {
+      "id": "caleta-del-burro",
+      "regionId": "ES.53",
+      "name": "Caleta del Burro",
+      "area": "Lanzarote",
+      "latitude": 29.2402,
+      "longitude": -13.5278,
+      "stationId": "model-eot20-caleta-del-burro"
+    },
+    {
+      "id": "el-charcon",
+      "regionId": "ES.53",
+      "name": "El Charcón",
+      "area": "Lanzarote",
+      "latitude": 29.1328,
+      "longitude": -13.4586,
+      "stationId": "model-eot20-el-charcon"
+    },
+    {
+      "id": "playa-del-caseron",
+      "regionId": "ES.53",
+      "name": "Playa del Caserón",
+      "area": "Fuerteventura",
+      "latitude": 28.7079,
+      "longitude": -13.8378,
+      "stationId": "model-eot20-playa-del-caseron"
+    },
+    {
+      "id": "playa-de-larga",
+      "regionId": "ES.53",
+      "name": "Playa de Larga",
+      "area": "Fuerteventura",
+      "latitude": 28.6957,
+      "longitude": -13.8328,
+      "stationId": "model-eot20-playa-de-larga"
+    }
+  ]
+}
